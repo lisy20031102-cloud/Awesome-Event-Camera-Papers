@@ -1,0 +1,57 @@
+name: Missing paper
+description: Suggest a verified Event Camera or Visual SNN paper for the index.
+title: "[Paper]: "
+labels: ["missing-paper"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public entries require official acceptance or publication evidence. arXiv-only candidates are retained in the review queue until verified.
+  - type: input
+    id: title
+    attributes:
+      label: Original English title
+      description: Use the title as it appears in the official record.
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue or journal
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Publication year
+      placeholder: "2026"
+    validations:
+      required: true
+  - type: input
+    id: official-evidence
+    attributes:
+      label: Official evidence URL
+      description: Proceedings, official venue list, publisher page, or DOI record.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: paper-url
+    attributes:
+      label: Paper URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: checkboxes
+    id: catalogs
+    attributes:
+      label: Catalog selection
+      options:
+        - label: Event Camera Papers
+        - label: Visual SNN Papers
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Optional code/project links or notes

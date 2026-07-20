@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <entry>
+    <id>http://arxiv.org/abs/2501.01234v3</id>
+    <updated>2025-01-10T00:00:00Z</updated>
+    <published>2025-01-02T00:00:00Z</published>
+    <title>Event Camera Pretraining</title>
+    <summary>Learn visual representations from events.</summary>
+    <author><name>Ada Lovelace</name></author>
+    <author><name>Grace Hopper</name></author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.01234v1</id>
+    <published>2023-01-02T00:00:00Z</published>
+    <title>Old Preprint</title>
+    <summary>Old.</summary>
+    <author><name>Ignored Author</name></author>
+  </entry>
+</feed>

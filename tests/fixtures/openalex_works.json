@@ -1,0 +1,26 @@
+{
+  "meta": {"next_cursor": null},
+  "results": [
+    {
+      "id": "https://openalex.org/W1",
+      "doi": "https://doi.org/10.1000/OPENALEX.EVENT",
+      "title": "Indexed Event Vision",
+      "publication_date": "2025-01-10",
+      "authorships": [
+        {"author": {"display_name": "Ada Lovelace"}},
+        {"author": {"display_name": "Grace Hopper"}}
+      ],
+      "primary_location": {
+        "landing_page_url": "https://example.org/indexed-event",
+        "source": {"display_name": "Nature Machine Intelligence"}
+      }
+    },
+    {
+      "id": "https://openalex.org/W2",
+      "title": "Other Venue",
+      "publication_date": "2025-01-10",
+      "authorships": [],
+      "primary_location": {"landing_page_url": "https://example.org/other", "source": {"display_name": "Other"}}
+    }
+  ]
+}

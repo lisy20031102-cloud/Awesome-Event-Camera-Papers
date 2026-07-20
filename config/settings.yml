@@ -1,0 +1,8 @@
+start_year: 2024
+end_year: auto
+timeout_seconds: 20
+concurrency: 4
+retries: 3
+title_similarity: 96
+cache_dir: .cache/http
+discovery_collectors: [arxiv]

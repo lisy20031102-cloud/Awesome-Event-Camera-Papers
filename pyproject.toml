@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "event-camera-papers"
+version = "0.1.0"
+description = "Curate verified event-camera and visual-SNN papers."
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic",
+    "httpx",
+    "beautifulsoup4",
+    "PyYAML",
+    "rapidfuzz",
+    "typer",
+    "jinja2",
+    "tenacity",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy",
+    "pre-commit",
+    "pytest",
+    "pytest-cov",
+    "respx",
+    "ruff",
+]
+
+[project.scripts]
+event-papers = "event_camera_papers.cli:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: opt-in checks that may contact public upstream sources",
+]
+
+[tool.coverage.report]
+fail_under = 85
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.mypy]
+strict = true
+mypy_path = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+event_camera_papers = ["templates/*.j2"]
