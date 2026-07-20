@@ -1,0 +1,1273 @@
+version: 1
+papers:
+- id: cvpr-2026-adaptive-spatial-temporal-window-unlocking-the-potential-of-event-cameras-in-heterogeneous-velocity-scenarios
+  title: 'Adaptive Spatial-Temporal Window: Unlocking the Potential of Event Cameras
+    in Heterogeneous Velocity Scenarios'
+  authors:
+  - Zhipeng Sui
+  - Haiqing Hao
+  - Weihua He
+  - Seng-Hong Lee
+  - Wenhui Wang
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - event representation
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Sui_Adaptive_Spatial-Temporal_Window_Unlocking_the_Potential_of_Event_Cameras_in_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Sui_Adaptive_Spatial-Temporal_Window_Unlocking_the_Potential_of_Event_Cameras_in_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-ae2vid-event-based-video-reconstruction-via-aperture-modulation
+  title: 'AE2VID: Event-based Video Reconstruction via Aperture Modulation'
+  authors:
+  - Chenxu Bai
+  - Boyu Li
+  - Peiqi Duan
+  - Xinyu Zhou
+  - Hanyue Lou
+  - Boxin Shi
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - video reconstruction
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Bai_AE2VID_Event-based_Video_Reconstruction_via_Aperture_Modulation_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Bai_AE2VID_Event-based_Video_Reconstruction_via_Aperture_Modulation_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-darkshake-dvs-event-based-human-action-recognition-under-low-light-and-shaking-camera-conditions
+  title: 'DarkShake-DVS: Event-based Human Action Recognition under Low-light and
+    Shaking Camera Conditions'
+  authors:
+  - Jiaqi Chen
+  - Qinfu Xu
+  - Liyuan Pan
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - action recognition
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DarkShake-DVS_Event-based_Human_Action_Recognition_under_Low-light_and_Shaking_Camera_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DarkShake-DVS_Event-based_Human_Action_Recognition_under_Low-light_and_Shaking_Camera_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-event-based-visual-deformation-measurement
+  title: Event-based Visual Deformation Measurement
+  authors:
+  - Yuliang Wu
+  - Wei Zhai
+  - Yuxin Cui
+  - Tiesong Zhao
+  - Yang Cao
+  - Zheng-Jun Zha
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - deformation measurement
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Event-based_Visual_Deformation_Measurement_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Event-based_Visual_Deformation_Measurement_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-event-structural-valley-a-unified-theoretical-and-practical-framework-for-event-camera-autofocus
+  title: 'Event Structural Valley: A Unified Theoretical and Practical Framework for
+    Event Camera Autofocus'
+  authors:
+  - Xijie Xiang
+  - Lin Zhu
+  - Wei Zhang
+  - Yonghong Tian
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - autofocus
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_Event_Structural_Valley_A_Unified_Theoretical_and_Practical_Framework_for_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_Event_Structural_Valley_A_Unified_Theoretical_and_Practical_Framework_for_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-event6d-event-based-novel-object-6d-pose-tracking
+  title: 'Event6D: Event-based Novel Object 6D Pose Tracking'
+  authors:
+  - Jae-Young Kang
+  - Hoonhee Cho
+  - Taeyeop Lee
+  - Minjun Kang
+  - Bowen Wen
+  - Youngho Kim
+  - Kuk-Jin Yoon
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - 6d pose tracking
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Event6D_Event-based_Novel_Object_6D_Pose_Tracking_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Event6D_Event-based_Novel_Object_6D_Pose_Tracking_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-eventdrive-event-cameras-for-vision-language-driving-intelligence
+  title: 'EventDrive: Event Cameras for Vision-Language Driving Intelligence'
+  authors:
+  - Dongyue Lu
+  - Rong Li
+  - Ao Liang
+  - Lingdong Kong
+  - Wei Yin
+  - Lai Xing Ng
+  - Benoit R. Cottereau
+  - Camille Simon Chane
+  - Wei Tsang Ooi
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - driving intelligence
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-eventgait-towards-robust-gait-recognition-with-event-streams
+  title: 'EventGait: Towards Robust Gait Recognition with Event Streams'
+  authors:
+  - Senyan Xu
+  - Shuai Chen
+  - Chuanfu Shen
+  - Kean Liu
+  - Zhijing Sun
+  - Chengzhi Cao
+  - Xueyang Fu
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  - visual-snn
+  tasks:
+  - gait recognition
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EventGait_Towards_Robust_Gait_Recognition_with_Event_Streams_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EventGait_Towards_Robust_Gait_Recognition_with_Event_Streams_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-eventhub-data-factory-for-generalizable-event-based-stereo-networks-without-active-sensors
+  title: 'EventHub: Data Factory for Generalizable Event-Based Stereo Networks without
+    Active Sensors'
+  authors:
+  - Luca Bartolomei
+  - Fabio Tosi
+  - Matteo Poggi
+  - Stefano Mattoccia
+  - Guillermo Gallego
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - dataset
+  - stereo vision
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Bartolomei_EventHub_Data_Factory_for_Generalizable_Event-Based_Stereo_Networks_without_Active_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Bartolomei_EventHub_Data_Factory_for_Generalizable_Event-Based_Stereo_Networks_without_Active_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-fasteventdgs-deformable-gaussian-splatting-for-fast-dynamic-scenes-from-a-single-event-camera
+  title: 'FastEventDGS: Deformable Gaussian Splatting for Fast Dynamic Scenes from
+    a Single Event Camera'
+  authors:
+  - Zijia Dai
+  - Nico Messikommer
+  - Rong Zou
+  - Nikola Zubic
+  - Davide Scaramuzza
+  - Laurent Kneip
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - neural rendering
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Dai_FastEventDGS_Deformable_Gaussian_Splatting_for_Fast_Dynamic_Scenes_from_a_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Dai_FastEventDGS_Deformable_Gaussian_Splatting_for_Fast_Dynamic_Scenes_from_a_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-moving-border-ownership-for-event-based-motion-segmentation
+  title: Moving Border Ownership for Event-based Motion Segmentation
+  authors:
+  - Zhiyuan Hua
+  - Cornelia Fermüller
+  - Yiannis Aloimonos
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - motion segmentation
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Hua_Moving_Border_Ownership_for_Event-based_Motion_Segmentation_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Hua_Moving_Border_Ownership_for_Event-based_Motion_Segmentation_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-on-the-role-of-temporal-granularity-in-the-robustness-of-spiking-neural-networks
+  title: On the Role of Temporal Granularity in the Robustness of Spiking Neural Networks
+  authors:
+  - Mengting Xu
+  - Shi Gu
+  - Peng Lin
+  - De Ma
+  - Huajin Tang
+  - Qian Zheng
+  - Gang Pan
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual robustness
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_On_the_Role_of_Temporal_Granularity_in_the_Robustness_of_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_On_the_Role_of_Temporal_Granularity_in_the_Robustness_of_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-one-shot-flow-any-time-frame-a-bidirectional-warping-framework-for-event-based-video-frame-interpolation
+  title: 'One-Shot Flow, Any-Time Frame: A Bidirectional Warping Framework for Event-Based
+    Video Frame Interpolation'
+  authors:
+  - Linghui Fu
+  - Yuhan Liu
+  - Hao Chen
+  - Zhen Yang
+  - Yongjian Deng
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - frame interpolation
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Fu_One-Shot_Flow_Any-Time_Frame_A_Bidirectional_Warping_Framework_for_Event-Based_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Fu_One-Shot_Flow_Any-Time_Frame_A_Bidirectional_Warping_Framework_for_Event-Based_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-reconstructing-spiking-neural-networks-using-a-single-neuron-with-autapses
+  title: Reconstructing Spiking Neural Networks Using a Single Neuron with Autapses
+  authors:
+  - Wuque Cai
+  - Hongze Sun
+  - Quan Tang
+  - Shifeng Mao
+  - Zhenxing Wang
+  - Jiayi He
+  - Duo Chen
+  - Dezhong Yao
+  - Daqing Guo
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual representation
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Reconstructing_Spiking_Neural_Networks_Using_a_Single_Neuron_with_Autapses_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Reconstructing_Spiking_Neural_Networks_Using_a_Single_Neuron_with_Autapses_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-robust-spiking-neural-networks-by-temporal-mutual-information
+  title: Robust Spiking Neural Networks by Temporal Mutual Information
+  authors:
+  - Mengting Xu
+  - Shi Gu
+  - Peng Lin
+  - De Ma
+  - Huajin Tang
+  - Qian Zheng
+  - Gang Pan
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual robustness
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Robust_Spiking_Neural_Networks_by_Temporal_Mutual_Information_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Robust_Spiking_Neural_Networks_by_Temporal_Mutual_Information_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-sdtrack-a-baseline-for-event-based-tracking-via-spiking-neural-networks
+  title: 'SDTrack: A Baseline for Event-based Tracking via Spiking Neural Networks'
+  authors:
+  - Yimeng Shan
+  - Zhenbang Ren
+  - Haodi Wu
+  - Wenjie Wei
+  - Rui-Jie Zhu
+  - Shuai Wang
+  - Dehao Zhang
+  - Yichen Xiao
+  - Jieyuan Zhang
+  - Kexin Shi
+  - Jingzhinan Wang
+  - Jason K. Eshraghian
+  - Haicheng Qu
+  - Malu Zhang
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  - visual-snn
+  tasks:
+  - object tracking
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Shan_SDTrack_A_Baseline_for_Event-based_Tracking_via_Spiking_Neural_Networks_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Shan_SDTrack_A_Baseline_for_Event-based_Tracking_via_Spiking_Neural_Networks_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-smv-ear-bring-spatiotemporal-multi-view-representation-learning-into-efficient-event-based-action-recognition
+  title: 'SMV-EAR: Bring Spatiotemporal Multi-View Representation Learning into Efficient
+    Event-Based Action Recognition'
+  authors:
+  - Rui Fan
+  - Weidong Hao
+  - Juntao Guan
+  - Lai Rui
+  - Tong Wu
+  - Fanhong Zeng
+  - Lin Gu
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - action recognition
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SMV-EAR_Bring_Spatiotemporal_Multi-View_Representation_Learning_into_Efficient_Event-Based_Action_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SMV-EAR_Bring_Spatiotemporal_Multi-View_Representation_Learning_into_Efficient_Event-Based_Action_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-spiketrack-high-performance-and-energy-efficient-event-based-object-tracking-with-spiking-neural-network
+  title: 'SpikeTrack: High-performance and Energy-efficient Event-Based Object Tracking
+    with Spiking Neural Network'
+  authors:
+  - Yang Wang
+  - Jiqing Zhang
+  - Chuanyu Sun
+  - Qianhui Liu
+  - Huilin Ge
+  - Ziqi Wei
+  - Xin Yang
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  - visual-snn
+  tasks:
+  - object tracking
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SpikeTrack_High-performance_and_Energy-efficient_Event-Based_Object_Tracking_with_Spiking_Neural_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SpikeTrack_High-performance_and_Energy-efficient_Event-Based_Object_Tracking_with_Spiking_Neural_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-stable-spike-dual-consistency-optimization-via-bitwise-and-operations-for-spiking-neural-networks
+  title: 'Stable Spike: Dual Consistency Optimization via Bitwise AND Operations for
+    Spiking Neural Networks'
+  authors:
+  - Yongqi Ding
+  - Kunshan Yang
+  - Linze Li
+  - Yiyang Zhang
+  - Mengmeng Jing
+  - Lin Zuo
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual robustness
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Stable_Spike_Dual_Consistency_Optimization_via_Bitwise_AND_Operations_for_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Stable_Spike_Dual_Consistency_Optimization_via_Bitwise_AND_Operations_for_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-temporal-interaction-in-spiking-transformers-with-multi-delay-mixer
+  title: Temporal Interaction in Spiking Transformers with Multi-Delay Mixer
+  authors:
+  - Kexin Shi
+  - Hanwen Liu
+  - Zeyang Song
+  - Yang Liu
+  - Jieyuan Zhang
+  - Shuai Wang
+  - Jibin Wu
+  - Malu Zhang
+  - Yang Yang
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual recognition
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Temporal_Interaction_in_Spiking_Transformers_with_Multi-Delay_Mixer_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Temporal_Interaction_in_Spiking_Transformers_with_Multi-Delay_Mixer_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-temporal-representation-enhancement-tre-learning-to-forget-dominant-patterns-for-enhanced-temporal-spiking-features
+  title: 'Temporal Representation Enhancement (TRE): Learning to Forget Dominant Patterns
+    for Enhanced Temporal Spiking Features'
+  authors:
+  - Wei Liu
+  - Li Yang
+  - Yufei Wang
+  - Han Xiao
+  - Boyu Cai
+  - Weiming Hu
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual recognition
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Temporal_Representation_Enhancement_TRE_Learning_to_Forget_Dominant_Patterns_for_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Temporal_Representation_Enhancement_TRE_Learning_to_Forget_Dominant_Patterns_for_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2026-towards-reliable-evaluation-of-adversarial-robustness-for-spiking-neural-networks
+  title: Towards Reliable Evaluation of Adversarial Robustness for Spiking Neural
+    Networks
+  authors:
+  - Jihang Wang
+  - Dongcheng Zhao
+  - Ruolin Chen
+  - Qian Zhang
+  - Yi Zeng
+  year: 2026
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual robustness
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Reliable_Evaluation_of_Adversarial_Robustness_for_Spiking_Neural_Networks_CVPR_2026_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Reliable_Evaluation_of_Adversarial_Robustness_for_Spiking_Neural_Networks_CVPR_2026_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-active-event-based-stereo-vision
+  title: Active Event-based Stereo Vision
+  authors:
+  - Jianing Li
+  - Yunjian Zhang
+  - Haiqian Han
+  - Xiangyang Ji
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - stereo vision
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Li_Active_Event-based_Stereo_Vision_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Li_Active_Event-based_Stereo_Vision_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-brain-inspired-spiking-neural-networks-for-energy-efficient-object-detection
+  title: Brain-Inspired Spiking Neural Networks for Energy-Efficient Object Detection
+  authors:
+  - Ziqi Li
+  - Tao Gao
+  - Yisheng An
+  - Ting Chen
+  - Jing Zhang
+  - Yuanbo Wen
+  - Mengkun Liu
+  - Qianxi Zhang
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - object detection
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Li_Brain-Inspired_Spiking_Neural_Networks_for_Energy-Efficient_Object_Detection_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Li_Brain-Inspired_Spiking_Neural_Networks_for_Energy-Efficient_Object_Detection_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-edcflow-exploring-temporally-dense-difference-maps-for-event-based-optical-flow-estimation
+  title: 'EDCFlow: Exploring Temporally Dense Difference Maps for Event-based Optical
+    Flow Estimation'
+  authors:
+  - Daikun Liu
+  - Lei Cheng
+  - Teng Wang
+  - Changyin Sun
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - optical flow
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Liu_EDCFlow_Exploring_Temporally_Dense_Difference_Maps_for_Event-based_Optical_Flow_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Liu_EDCFlow_Exploring_Temporally_Dense_Difference_Maps_for_Event-based_Optical_Flow_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-etap-event-based-tracking-of-any-point
+  title: 'ETAP: Event-based Tracking of Any Point'
+  authors:
+  - Friedhelm Hamann
+  - Daniel Gehrig
+  - Filbert Febryanto
+  - Kostas Daniilidis
+  - Guillermo Gallego
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - point tracking
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Hamann_ETAP_Event-based_Tracking_of_Any_Point_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Hamann_ETAP_Event-based_Tracking_of_Any_Point_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-ev-3dod-pushing-the-temporal-boundaries-of-3d-object-detection-with-event-cameras
+  title: 'Ev-3DOD: Pushing the Temporal Boundaries of 3D Object Detection with Event
+    Cameras'
+  authors:
+  - Hoonhee Cho
+  - Jae-Young Kang
+  - Youngho Kim
+  - Kuk-Jin Yoon
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - 3d object detection
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Cho_Ev-3DOD_Pushing_the_Temporal_Boundaries_of_3D_Object_Detection_with_Event_Cameras_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Cho_Ev-3DOD_Pushing_the_Temporal_Boundaries_of_3D_Object_Detection_with_Event_Cameras_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-event-based-video-super-resolution-via-state-space-models
+  title: Event-based Video Super-Resolution via State Space Models
+  authors:
+  - Zeyu Xiao
+  - Xinchao Wang
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - video super-resolution
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Event-based_Video_Super-Resolution_via_State_Space_Models_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Xiao_Event-based_Video_Super-Resolution_via_State_Space_Models_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-event-ellipsometer-event-based-mueller-matrix-video-imaging
+  title: 'Event Ellipsometer: Event-based Mueller-Matrix Video Imaging'
+  authors:
+  - Ryota Maeda
+  - Yunseong Moon
+  - Seung-Hwan Baek
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - video imaging
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Maeda_Event_Ellipsometer_Event-based_Mueller-Matrix_Video_Imaging_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Maeda_Event_Ellipsometer_Event-based_Mueller-Matrix_Video_Imaging_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-eventfly-event-camera-perception-from-ground-to-the-sky
+  title: 'EventFly: Event Camera Perception from Ground to the Sky'
+  authors:
+  - Lingdong Kong
+  - Dongyue Lu
+  - Xiang Xu
+  - Lai Xing Ng
+  - Wei Tsang Ooi
+  - Benoit R. Cottereau
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - aerial perception
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Kong_EventFly_Event_Camera_Perception_from_Ground_to_the_Sky_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Kong_EventFly_Event_Camera_Perception_from_Ground_to_the_Sky_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-eventpsr-surface-normal-and-reflectance-estimation-from-photometric-stereo-using-an-event-camera
+  title: 'EventPSR: Surface Normal and Reflectance Estimation from Photometric Stereo
+    Using an Event Camera'
+  authors:
+  - Bohan Yu
+  - Jin Han
+  - Boxin Shi
+  - Imari Sato
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - photometric stereo
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Yu_EventPSR_Surface_Normal_and_Reflectance_Estimation_from_Photometric_Stereo_Using_an_Event_Camera_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Yu_EventPSR_Surface_Normal_and_Reflectance_Estimation_from_Photometric_Stereo_Using_an_Event_Camera_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-eventsplat-3d-gaussian-splatting-from-moving-event-cameras-for-real-time-rendering
+  title: 'EventSplat: 3D Gaussian Splatting from Moving Event Cameras for Real-time
+    Rendering'
+  authors:
+  - Toshiya Yura
+  - Ashkan Mirzaei
+  - Igor Gilitschenski
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - neural rendering
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Yura_EventSplat_3D_Gaussian_Splatting_from_Moving_Event_Cameras_for_Real-time_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Yura_EventSplat_3D_Gaussian_Splatting_from_Moving_Event_Cameras_for_Real-time_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-full-dof-egomotion-estimation-for-event-cameras-using-geometric-solvers
+  title: Full-DoF Egomotion Estimation for Event Cameras Using Geometric Solvers
+  authors:
+  - Ji Zhao
+  - Banglei Guan
+  - Zibin Liu
+  - Laurent Kneip
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - egomotion estimation
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_Full-DoF_Egomotion_Estimation_for_Event_Cameras_Using_Geometric_Solvers_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Zhao_Full-DoF_Egomotion_Estimation_for_Event_Cameras_Using_Geometric_Solvers_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-spiking-transformer-with-spatial-temporal-attention
+  title: Spiking Transformer with Spatial-Temporal Attention
+  authors:
+  - Donghyun Lee
+  - Yuhang Li
+  - Youngeun Kim
+  - Shiting Xiao
+  - Priyadarshini Panda
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual recognition
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Lee_Spiking_Transformer_with_Spatial-Temporal_Attention_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Lee_Spiking_Transformer_with_Spatial-Temporal_Attention_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-temporal-separation-with-entropy-regularization-for-knowledge-distillation-in-spiking-neural-networks
+  title: Temporal Separation with Entropy Regularization for Knowledge Distillation
+    in Spiking Neural Networks
+  authors:
+  - Kairong Yu
+  - Chengting Yu
+  - Tianqing Zhang
+  - Xiaochen Zhao
+  - Shu Yang
+  - Hongwei Wang
+  - Qiang Zhang
+  - Qi Xu
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - knowledge distillation
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Yu_Temporal_Separation_with_Entropy_Regularization_for_Knowledge_Distillation_in_Spiking_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Yu_Temporal_Separation_with_Entropy_Regularization_for_Knowledge_Distillation_in_Spiking_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-timetracker-event-based-continuous-point-tracking-for-video-frame-interpolation-with-non-linear-motion
+  title: 'TimeTracker: Event-based Continuous Point Tracking for Video Frame Interpolation
+    with Non-linear Motion'
+  authors:
+  - Haoyue Liu
+  - Jinghan Xu
+  - Yi Chang
+  - Hanyu Zhou
+  - Haozhi Zhao
+  - Lin Wang
+  - Luxin Yan
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - frame interpolation
+  - point tracking
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/Liu_TimeTracker_Event-based_Continuous_Point_Tracking_for_Video_Frame_Interpolation_with_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/Liu_TimeTracker_Event-based_Continuous_Point_Tracking_for_Video_Frame_Interpolation_with_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2025-vistream-improving-computation-efficiency-of-visual-streaming-perception-via-law-of-charge-conservation-inspired-spiking-neural-network
+  title: 'VISTREAM: Improving Computation Efficiency of Visual Streaming Perception
+    via Law-of-Charge-Conservation Inspired Spiking Neural Network'
+  authors:
+  - Kang You
+  - Ziling Wei
+  - Jing Yan
+  - Boning Zhang
+  - Qinghai Guo
+  - Yaoyu Zhang
+  - Zhezhi He
+  year: 2025
+  venue: CVPR
+  status: published
+  catalogs:
+  - visual-snn
+  tasks:
+  - visual streaming
+  modalities:
+  - visual
+  paper_url: https://openaccess.thecvf.com/content/CVPR2025/html/You_VISTREAM_Improving_Computation_Efficiency_of_Visual_Streaming_Perception_via_Law-of-Charge-Conservation_CVPR_2025_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2025/html/You_VISTREAM_Improving_Computation_Efficiency_of_Visual_Streaming_Perception_via_Law-of-Charge-Conservation_CVPR_2025_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2024-3d-feature-tracking-via-event-camera
+  title: 3D Feature Tracking via Event Camera
+  authors:
+  - Siqi Li
+  - Zhikuan Zhou
+  - Zhou Xue
+  - Yipeng Li
+  - Shaoyi Du
+  - Yue Gao
+  year: 2024
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - feature tracking
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2024/html/Li_3D_Feature_Tracking_via_Event_Camera_CVPR_2024_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2024/html/Li_3D_Feature_Tracking_via_Event_Camera_CVPR_2024_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2024-event-based-structure-from-orbit
+  title: Event-based Structure-from-Orbit
+  authors:
+  - Ethan Elms
+  - Yasir Latif
+  - Tae Ha Park
+  - Tat-Jun Chin
+  year: 2024
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - 3d reconstruction
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2024/html/Elms_Event-based_Structure-from-Orbit_CVPR_2024_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2024/html/Elms_Event-based_Structure-from-Orbit_CVPR_2024_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2024-eventdance-unsupervised-source-free-cross-modal-adaptation-for-event-based-object-recognition
+  title: 'EventDance: Unsupervised Source-free Cross-modal Adaptation for Event-based
+    Object Recognition'
+  authors:
+  - Xu Zheng
+  - Lin Wang
+  year: 2024
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - domain adaptation
+  - recognition
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2024/html/Zheng_EventDance_Unsupervised_Source-free_Cross-modal_Adaptation_for_Event-based_Object_Recognition_CVPR_2024_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2024/html/Zheng_EventDance_Unsupervised_Source-free_Cross-modal_Adaptation_for_Event-based_Object_Recognition_CVPR_2024_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2024-eventps-real-time-photometric-stereo-using-an-event-camera
+  title: 'EventPS: Real-Time Photometric Stereo Using an Event Camera'
+  authors:
+  - Bohan Yu
+  - Jieji Ren
+  - Jin Han
+  - Feishi Wang
+  - Jinxiu Liang
+  - Boxin Shi
+  year: 2024
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - photometric stereo
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2024/html/Yu_EventPS_Real-Time_Photometric_Stereo_Using_an_Event_Camera_CVPR_2024_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2024/html/Yu_EventPS_Real-Time_Photometric_Stereo_Using_an_Event_Camera_CVPR_2024_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2024-exact-language-guided-conceptual-reasoning-and-uncertainty-estimation-for-event-based-action-recognition-and-more
+  title: 'ExACT: Language-guided Conceptual Reasoning and Uncertainty Estimation for
+    Event-based Action Recognition and More'
+  authors:
+  - Jiazhou Zhou
+  - Xu Zheng
+  - Yuanhuiyi Lyu
+  - Lin Wang
+  year: 2024
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - action recognition
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2024/html/Zhou_ExACT_Language-guided_Conceptual_Reasoning_and_Uncertainty_Estimation_for_Event-based_Action_CVPR_2024_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2024/html/Zhou_ExACT_Language-guided_Conceptual_Reasoning_and_Uncertainty_Estimation_for_Event-based_Action_CVPR_2024_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2024-led-a-large-scale-real-world-paired-dataset-for-event-camera-denoising
+  title: 'LED: A Large-scale Real-world Paired Dataset for Event Camera Denoising'
+  authors:
+  - Yuxing Duan
+  year: 2024
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - dataset
+  - denoising
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2024/html/Duan_LED_A_Large-scale_Real-world_Paired_Dataset_for_Event_Camera_Denoising_CVPR_2024_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2024/html/Duan_LED_A_Large-scale_Real-world_Paired_Dataset_for_Event_Camera_Denoising_CVPR_2024_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2024-sd2event-self-supervised-learning-of-dynamic-detectors-and-contextual-descriptors-for-event-cameras
+  title: SD2Event:Self-supervised Learning of Dynamic Detectors and Contextual Descriptors
+    for Event Cameras
+  authors:
+  - Yuan Gao
+  - Yuqing Zhu
+  - Xinjun Li
+  - Yimin Du
+  - Tianzhu Zhang
+  year: 2024
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - feature detection
+  - self-supervised learning
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2024/html/Gao_SD2EventSelf-supervised_Learning_of_Dynamic_Detectors_and_Contextual_Descriptors_for_Event_CVPR_2024_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2024/html/Gao_SD2EventSelf-supervised_Learning_of_Dynamic_Detectors_and_Contextual_Descriptors_for_Event_CVPR_2024_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'
+- id: cvpr-2024-towards-robust-event-guided-low-light-image-enhancement-a-large-scale-real-world-event-image-dataset-and-novel-approach
+  title: 'Towards Robust Event-guided Low-Light Image Enhancement: A Large-Scale Real-World
+    Event-Image Dataset and Novel Approach'
+  authors:
+  - Guoqiang Liang
+  - Kanghao Chen
+  - Hangyu Li
+  - Yunfan Lu
+  - Lin Wang
+  year: 2024
+  venue: CVPR
+  status: published
+  catalogs:
+  - event-camera
+  tasks:
+  - dataset
+  - image enhancement
+  modalities:
+  - event camera
+  paper_url: https://openaccess.thecvf.com/content/CVPR2024/html/Liang_Towards_Robust_Event-guided_Low-Light_Image_Enhancement_A_Large-Scale_Real-World_Event-Image_CVPR_2024_paper.html
+  evidence_url: https://openaccess.thecvf.com/content/CVPR2024/html/Liang_Towards_Robust_Event-guided_Low-Light_Image_Enhancement_A_Large-Scale_Real-World_Event-Image_CVPR_2024_paper.html
+  code_url: null
+  project_url: null
+  doi: null
+  arxiv_id: null
+  sources:
+  - cvf
+  first_seen: '2026-07-17'
+  last_verified: '2026-07-17'

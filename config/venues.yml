@@ -1,0 +1,141 @@
+venues:
+  - name: CVPR
+    aliases: ["Conference on Computer Vision and Pattern Recognition"]
+    family: conference
+    priority: 10
+    enabled_collectors: [cvf, openalex, dblp, crossref]
+  - name: ICCV
+    aliases: ["International Conference on Computer Vision"]
+    family: conference
+    priority: 20
+    enabled_collectors: [cvf, openalex, dblp, crossref]
+  - name: ECCV
+    aliases: ["European Conference on Computer Vision"]
+    family: conference
+    priority: 30
+    enabled_collectors: [ecva, openalex, dblp, crossref]
+  - name: WACV
+    aliases: ["Winter Conference on Applications of Computer Vision"]
+    family: conference
+    priority: 40
+    enabled_collectors: [cvf, openalex, dblp, crossref]
+  - name: BMVC
+    aliases: ["British Machine Vision Conference"]
+    family: conference
+    priority: 50
+    enabled_collectors: [openalex, dblp, crossref]
+  - name: ICLR
+    aliases: ["International Conference on Learning Representations"]
+    family: conference
+    priority: 60
+    enabled_collectors: [openreview, openalex, dblp, crossref]
+  - name: ICML
+    aliases: ["International Conference on Machine Learning"]
+    family: conference
+    priority: 70
+    enabled_collectors: [pmlr, openalex, dblp, crossref]
+  - name: NeurIPS
+    aliases: ["NIPS", "Conference on Neural Information Processing Systems"]
+    family: conference
+    priority: 80
+    enabled_collectors: [openreview, openalex, dblp, crossref]
+  - name: AAAI
+    aliases: ["AAAI Conference on Artificial Intelligence"]
+    family: conference
+    priority: 90
+    enabled_collectors: [openalex, dblp, crossref]
+  - name: IJCAI
+    aliases: ["International Joint Conference on Artificial Intelligence"]
+    family: conference
+    priority: 100
+    enabled_collectors: [openalex, dblp, crossref]
+  - name: ACM MM
+    aliases: ["ACM Multimedia", "ACM International Conference on Multimedia"]
+    family: conference
+    priority: 110
+    enabled_collectors: [openalex, dblp, crossref]
+  - name: CoRL
+    aliases: ["Conference on Robot Learning"]
+    family: conference
+    priority: 120
+    enabled_collectors: [openreview, openalex, dblp, crossref]
+  - name: ICRA
+    aliases: ["International Conference on Robotics and Automation"]
+    family: conference
+    priority: 130
+    enabled_collectors: [openalex, dblp, crossref]
+  - name: IROS
+    aliases: ["International Conference on Intelligent Robots and Systems"]
+    family: conference
+    priority: 140
+    enabled_collectors: [openalex, dblp, crossref]
+  - name: RSS
+    aliases: ["Robotics: Science and Systems"]
+    family: conference
+    priority: 150
+    enabled_collectors: [openalex, dblp, crossref]
+  - name: Nature
+    aliases: []
+    family: journal
+    priority: 200
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: Science
+    aliases: []
+    family: journal
+    priority: 210
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: Cell
+    aliases: []
+    family: journal
+    priority: 220
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: Nature Machine Intelligence
+    aliases: []
+    family: journal
+    priority: 230
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: Nature Communications
+    aliases: []
+    family: journal
+    priority: 240
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: Nature Electronics
+    aliases: []
+    family: journal
+    priority: 250
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: Scientific Reports
+    aliases: []
+    family: journal
+    priority: 260
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: TPAMI
+    aliases: ["IEEE Transactions on Pattern Analysis and Machine Intelligence"]
+    family: journal
+    priority: 270
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: IJCV
+    aliases: ["International Journal of Computer Vision"]
+    family: journal
+    priority: 280
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: TNNLS
+    aliases: ["IEEE Transactions on Neural Networks and Learning Systems"]
+    family: journal
+    priority: 290
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: TRO
+    aliases: ["IEEE Transactions on Robotics"]
+    family: journal
+    priority: 300
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: RA-L
+    aliases: ["IEEE Robotics and Automation Letters"]
+    family: journal
+    priority: 310
+    enabled_collectors: [crossref, openalex, dblp]
+  - name: Pattern Recognition
+    aliases: []
+    family: journal
+    priority: 320
+    enabled_collectors: [crossref, openalex, dblp]

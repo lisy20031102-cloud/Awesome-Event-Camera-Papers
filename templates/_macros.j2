@@ -1,0 +1,3 @@
+{% macro paper_entry(paper, labels) -%}
+- {{ paper.title | markdown_escape }} (**{{ paper.venue | markdown_escape }} {{ paper.year }}**). [[{{ labels.paper }}]({{ paper.paper_url }})]{% if paper.code_url %} [[{{ labels.code }}]({{ paper.code_url }})]{% endif %}{% if paper.project_url %} [[{{ labels.project }}]({{ paper.project_url }})]{% endif %}{% for task in paper.tasks | sort %} `{{ task | markdown_escape }}`{% endfor %}{% for modality in paper.modalities | sort %} `{{ modality | markdown_escape }}`{% endfor %}
+{%- endmacro %}

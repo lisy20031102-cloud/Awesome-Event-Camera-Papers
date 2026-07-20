@@ -1,0 +1,41 @@
+event_camera:
+  - event camera
+  - frame-event
+  - event-based vision
+  - DVS
+  - DAVIS
+  - ATIS
+  - neuromorphic vision
+  - spike camera
+visual_snn:
+  - spiking neural network
+  - spiking neural networks
+  - SNN
+  - spiking vision
+visual_snn_title_overrides:
+  - "EventGait: Towards Robust Gait Recognition with Event Streams"
+vision:
+  - computer vision
+  - visual
+  - image
+  - video
+  - object detection
+  - object tracking
+  - recognition
+  - segmentation
+  - reconstruction
+  - optical flow
+  - depth estimation
+  - SLAM
+  - odometry
+  - neural rendering
+negative:
+  - language
+  - text
+  - audio
+  - speech
+  - graph learning
+  - reinforcement learning
+  - neuroscience
+  - time series
+  - generic optimization

@@ -1,0 +1,22 @@
+{
+  "notes": [
+    {
+      "id": "event-iclr-2026",
+      "content": {
+        "title": {"value": "Event-Driven Spiking Vision"},
+        "authors": {"value": ["Ada Lovelace", "Grace Hopper"]},
+        "decision": {"value": "Accept (Poster)"},
+        "venueid": {"value": "ICLR.cc/2026/Conference"}
+      }
+    },
+    {
+      "id": "irrelevant-iclr-2026",
+      "content": {
+        "title": {"value": "Language Models for Legal Text"},
+        "authors": {"value": ["Alan Turing"]},
+        "decision": {"value": "Accept (Poster)"},
+        "venueid": {"value": "ICLR.cc/2026/Conference"}
+      }
+    }
+  ]
+}

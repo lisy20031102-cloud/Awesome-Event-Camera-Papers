@@ -1,0 +1,21 @@
+{
+  "result": {
+    "hits": {
+      "hit": [
+        {
+          "info": {
+            "title": "DBLP Event Camera Tracking",
+            "authors": {"author": ["Ada Lovelace", "Grace Hopper"]},
+            "year": "2025",
+            "venue": "CVPR",
+            "ee": "https://doi.org/10.1000/dblp.event",
+            "doi": "10.1000/DBLP.EVENT"
+          }
+        },
+        {
+          "info": {"title": "Old Event Camera", "year": "2023", "venue": "CVPR", "ee": "https://example.org/old"}
+        }
+      ]
+    }
+  }
+}

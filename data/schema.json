@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Awesome Event Camera Papers canonical data",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "papers"],
+      "properties": {
+        "version": {"type": "integer", "enum": [1]},
+        "papers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id", "title", "authors", "year", "venue", "status", "catalogs",
+              "tasks", "modalities", "paper_url", "evidence_url", "code_url", "project_url",
+              "doi", "arxiv_id", "sources", "first_seen", "last_verified"
+            ],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "title": {"type": "string", "minLength": 1},
+              "authors": {"type": "array", "items": {"type": "string"}},
+              "year": {"type": "integer", "minimum": 2024},
+              "venue": {"type": "string", "minLength": 1},
+              "status": {"type": "string", "enum": ["accepted", "published"]},
+              "catalogs": {"type": "array", "minItems": 1, "items": {"type": "string", "enum": ["event-camera", "visual-snn"]}},
+              "tasks": {"type": "array", "items": {"type": "string"}},
+              "modalities": {"type": "array", "items": {"type": "string"}},
+              "paper_url": {"type": "string", "minLength": 1},
+              "evidence_url": {"type": "string", "minLength": 1},
+              "code_url": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+              "project_url": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+              "doi": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+              "arxiv_id": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+              "sources": {"type": "array", "items": {"type": "string"}},
+              "first_seen": {"type": "string", "minLength": 1},
+              "last_verified": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "items"],
+      "properties": {
+        "version": {"type": "integer", "enum": [1]},
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "records", "reasons", "provenance"],
+            "properties": {
+              "title": {"type": "string", "minLength": 1},
+              "records": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "title", "authors", "year", "venue", "abstract", "paper_url", "evidence_url",
+                    "code_url", "project_url", "doi", "arxiv_id", "source", "source_kind", "claimed_status"
+                  ],
+                  "properties": {
+                    "title": {"type": "string", "minLength": 1},
+                    "authors": {"type": "array", "items": {"type": "string"}},
+                    "year": {"type": "integer", "minimum": 2024},
+                    "venue": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "abstract": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "paper_url": {"type": "string", "minLength": 1},
+                    "evidence_url": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "code_url": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "project_url": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "doi": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "arxiv_id": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "source": {"type": "string", "minLength": 1},
+                    "source_kind": {"type": "string", "enum": ["official", "publisher", "index", "preprint"]},
+                    "claimed_status": {"type": "string", "enum": ["accepted", "published", "unverified"]}
+                  }
+                }
+              },
+              "reasons": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+              "provenance": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["source", "source_kind", "claimed_status", "evidence_url", "venue", "year"],
+                  "properties": {
+                    "source": {"type": "string", "minLength": 1},
+                    "source_kind": {"type": "string", "enum": ["official", "publisher", "index", "preprint"]},
+                    "claimed_status": {"type": "string", "enum": ["accepted", "published", "unverified"]},
+                    "evidence_url": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "venue": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+                    "year": {"type": "integer", "minimum": 2024}
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

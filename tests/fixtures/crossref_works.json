@@ -1,0 +1,28 @@
+{
+  "message": {
+    "items": [
+      {
+        "title": ["Event Cameras in the Wild"],
+        "DOI": "https://doi.org/10.1000/EVENT.2025",
+        "URL": "https://publisher.example/event",
+        "author": [{"given": "Ada", "family": "Lovelace"}],
+        "container-title": ["Nature Machine Intelligence"],
+        "published-online": {"date-parts": [[2025, 2, 1]]}
+      },
+      {
+        "title": ["No DOI Event Paper"],
+        "URL": "https://publisher.example/no-doi",
+        "author": [{"name": "Grace Hopper"}],
+        "container-title": ["Nature Machine Intelligence"],
+        "published-print": {"date-parts": [[2025, 3, 1]]}
+      },
+      {
+        "title": ["Wrong Container"],
+        "DOI": "10.1000/wrong",
+        "container-title": ["Some Other Journal"],
+        "published-online": {"date-parts": [[2025, 2, 1]]}
+      }
+    ],
+    "next-cursor": "next-page"
+  }
+}
